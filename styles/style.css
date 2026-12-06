@@ -5,7 +5,7 @@
   inset: 0;
   z-index: 0;
   background-color: #000;
-  opacity: 0.4;
+  opacity: 0.6;
 }
 
 .address {
@@ -29,12 +29,12 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 97px 50px;
+  padding: 92px 50px 97px;
 }
 
 .header__links-list {
   display: flex;
-  gap: 16px;
+  gap: 10px;
   list-style: none;
   font-size: 18px;
   line-height: 21px;
@@ -54,7 +54,7 @@
 
 .header__logo {
   display: block;
-  width: 130px;
+  width: 135px;
 }
 
 .header__logo-image {
@@ -64,6 +64,7 @@
 .header__address {
   justify-self: end;
   max-width: 210px;
+  margin-right: 30px;
 }
 
 /* ---------- обложка ---------- */
@@ -84,7 +85,7 @@
   font-size: 100px;
   line-height: 135px;
   font-weight: bold;
-  letter-spacing: 0.25em;
+  letter-spacing: 30px;
   text-transform: uppercase;
 }
 
@@ -118,10 +119,10 @@
 }
 
 .cover__description-text {
-  font-size: 24px;
-  line-height: 28px;
+  font-size: 22px;
+  line-height: 26px;
   font-weight: normal;
-  word-spacing: 14px;
+  word-spacing: 18px;
   text-transform: uppercase;
 }
 
@@ -132,8 +133,8 @@
   border: 1px solid #fff;
   background: transparent;
   color: #fff;
-  font-size: 24px;
-  line-height: 28px;
+  font-size: 22px;
+  line-height: 26px;
   text-transform: uppercase;
   cursor: pointer;
 }
@@ -145,7 +146,7 @@
 }
 
 .lots__heading {
-  margin: 0 40px 30px;
+  margin: 0 40px 27px;
   font-size: 40px;
   line-height: 47px;
   font-weight: bold;
@@ -176,9 +177,9 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 40px;
+  gap: 30px;
   height: 100%;
-  padding: 60px 40px 50px;
+  padding: 48px 40px;
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -226,7 +227,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  padding: 150px 24px 180px;
+  padding: 154px 24px 181px;
 }
 
 .about__column {
@@ -250,7 +251,7 @@
 }
 
 .about__title {
-  margin: 105px 0 110px;
+  margin: 101px 0 100px;
   font-size: 40px;
   line-height: 47px;
   font-weight: bold;
@@ -271,7 +272,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: start;
-  padding: 0 50px 85px;
+  padding: 0 50px 83px;
 }
 
 .footer__address {
